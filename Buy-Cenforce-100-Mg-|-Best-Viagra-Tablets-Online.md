@@ -1,0 +1,1 @@
+It contains 100mg of the active ingredient Sildenafil citrate. Sildenafil citrate helps treat erectile dysfunction in men.[Cenforce 100 mg](https://www.edgenericstore.com/product/cenforce/) tablet is popularly known as the blue pill for treating erectile dysfunction (ED). It contains Sildenafil that make it an PDE5 inhibitor drug.
